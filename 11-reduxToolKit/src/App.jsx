@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import AddTodo from "../src/components/AddTodo"
-import Todos from './components/todos'
+import Todos from './components/Todos.jsx'
 function App() {
   const [count, setCount] = useState(0)
 
